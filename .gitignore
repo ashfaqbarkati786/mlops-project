@@ -2,9 +2,10 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+artifact/
 # C extensions
 *.so
+creds.txt
 
 # Distribution / packaging
 .Python
@@ -31,6 +32,7 @@ MANIFEST
 #  before PyInstaller builds the exe, so as to inject date/other infos into it.
 *.manifest
 *.spec
+creds.txt
 
 # Installer logs
 pip-log.txt
